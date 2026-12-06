@@ -226,7 +226,7 @@ body[data-view="home"] .header .nav,body[data-view="home"] .header .status,body[
 /* ===== Work su mobile: ruota di nomi (come riferimento) ===== */
 .wheel{display:none}
 #work.has-wheel .works-grid{display:none}
-#work.has-wheel .wheel{display:block;position:fixed;inset:0;z-index:1;perspective:900px;background:var(--ink);color:var(--paper);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#work.has-wheel .wheel{display:block;position:fixed;inset:0;z-index:1;background:var(--ink);color:var(--paper);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 body[data-view="work"]:has(#work.has-wheel){background:var(--ink)}
 .wheel-item{position:absolute;left:0;top:0;white-space:nowrap;font:500 var(--wfs,28px)/1 var(--sans);text-transform:uppercase;letter-spacing:-.01em;transform-origin:0 50%;will-change:transform,opacity;color:var(--paper);cursor:pointer}
 .wheel-dot{position:absolute;width:var(--wdot,22px);height:var(--wdot,22px);border-radius:50%;background:#e34345;transform:translate(-50%,-50%);pointer-events:none}
@@ -717,6 +717,12 @@ body[data-view="about"]:has(#about.idx){background:#fff}
 @media(max-width:820px){.ab-prev.pin canvas,.ab-prev.pin img{width:40vw!important;max-width:180px;height:auto!important;aspect-ratio:3/4}}
 
 /* ===== Ruota Works su smartphone: fondo chiaro ===== */
+#work.has-wheel .wheel{background:var(--paper)!important;color:var(--ink)!important}
+body[data-view="work"]:has(#work.has-wheel){background:var(--paper)!important}
+.wheel-item{color:var(--ink)!important}
+.wheel-hint,.wheel-cap{color:var(--muted)!important}
+.wheel-cap a{color:var(--ink)!important;border-bottom-color:rgba(17,17,15,.35)!important}
+.wheel-thumb{background:#e5e1d9!important}
 
 
 /* ===== Snake con le parole (About) ===== */
@@ -1228,8 +1234,7 @@ body[data-view="about"]{background:var(--paper)}
   function render(){ if(!W) return; sq.style.transform='rotate('+(pos*90).toFixed(2)+'deg)';
     items.forEach((a,j)=>{
       const d=mod(j-pos+M/2,M)-M/2, y=cy+d*itemH, ad=Math.abs(d);
-      const ang=Math.max(-70,Math.min(70,d*6.5)), z=-(1-Math.cos(ang*Math.PI/180))*itemH*4.2;
-      a.style.transform=`translate3d(${tx.toFixed(1)}px,${(y-fs/2).toFixed(2)}px,${z.toFixed(1)}px) rotateX(${(-ang).toFixed(2)}deg)`;
+      a.style.transform=`translate3d(${tx.toFixed(1)}px,${(y-fs/2).toFixed(2)}px,0)`;
       const edge=Math.min(1,Math.min(y-110,H-95-y)/70);
       a.style.opacity=(ad>M/2-0.6?0:Math.max(0.3,1-ad*0.7)*Math.max(0,edge)).toFixed(3);
       a.tabIndex=(j<N&&ad<0.5)?0:-1;
