@@ -947,14 +947,6 @@ body[data-view="about"]{background:var(--paper)}
   .mpw .mpn{padding:30px 20px 70px}
   body.mpon .to-top{display:none}
 }
-
-/* Rumore (grana) su tutte le immaginette del menu Works */
-.works-grid .tile-media::after,.wfm-i::after,.wheel-thumb::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.32;mix-blend-mode:overlay;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1.6 -0.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:160px 160px}
-.wheel-thumb.missing::after{display:block}
-
-/* Apertura lavoro: l'immagine scelta si allarga a tutto schermo */
-.zoomfx{position:fixed;z-index:200;object-fit:cover;pointer-events:none;margin:0;max-width:none}
 </style>
 
 <div class="portfolio">
@@ -1633,8 +1625,8 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
     const cx=grid.clientWidth/2, cy=grid.clientHeight/2+30, n=tiles.length;
     const nh=pick(cx,cy);
     if(nh!==hi){ if(hi>=0) tiles[hi].classList.remove('is-open'); hi=nh; if(hi>=0) tiles[hi].classList.add('is-open'); }
-    const k=1-Math.exp(-dt*14); // morbidezza
-    off+=(offT-off)*(1-Math.exp(-dt*16)); if(Math.abs(offT-off)<0.05) off=offT;
+    const k=1-Math.exp(-dt*9); // morbidezza
+    off+=(offT-off)*(1-Math.exp(-dt*12)); if(Math.abs(offT-off)<0.05) off=offT;
     let busy=Math.abs(offT-off)>0.05||!!drag;
     const U=tiles.map((t,i)=>wrap(i*step-off));
     tiles.forEach((t,i)=>{
@@ -1657,9 +1649,9 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
   function sync(){ mq.matches?start():stop(); }
   grid.addEventListener('pointermove',e=>{ const r=grid.getBoundingClientRect(); mx=e.clientX-r.left; my=e.clientY-r.top; kick(); });
   grid.addEventListener('pointerleave',()=>{ mx=my=null; kick(); });
-  grid.addEventListener('wheel',e=>{ if(!running) return; e.preventDefault(); offT+=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*1.5; kick(); },{passive:false});
+  grid.addEventListener('wheel',e=>{ if(!running) return; e.preventDefault(); offT+=(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*0.6; kick(); },{passive:false});
   grid.addEventListener('pointerdown',e=>{ if(!running||e.button!==0) return; drag={x:e.clientX,o:offT}; moved=0; kick(); });
-  window.addEventListener('pointermove',e=>{ if(!drag) return; const dx=e.clientX-drag.x; moved=Math.max(moved,Math.abs(dx)); if(moved>6){ offT=drag.o-dx*1.4; kick(); } });
+  window.addEventListener('pointermove',e=>{ if(!drag) return; const dx=e.clientX-drag.x; moved=Math.max(moved,Math.abs(dx)); if(moved>6){ offT=drag.o-dx; kick(); } });
   window.addEventListener('pointerup',()=>{ drag=null; });
   grid.addEventListener('click',e=>{ if(moved>6){ e.preventDefault(); e.stopPropagation(); moved=0; return; } if(!running) return; const t=hi>=0?tiles[hi]:null; if(t&&!e.target.closest('.tile')){ e.preventDefault(); location.hash=t.getAttribute('href'); } },true);
   grid.addEventListener('dragstart',e=>e.preventDefault());
@@ -1753,36 +1745,6 @@ setLanguage(savedLanguage||(navigator.language.toLowerCase().startsWith('it')?'i
   mob.addEventListener?mob.addEventListener('change',sync):mob.addListener(sync);
   document.querySelectorAll('.language-switch button').forEach(b=>b.addEventListener('click',()=>setTimeout(()=>{const l=document.documentElement.lang==='it'?'it':'en';wrap.querySelectorAll('[data-en]').forEach(e=>{e.textContent=e.dataset[l];});},0)));
   requestAnimationFrame(sync);
-})();
-</script>
-<script>
-/* Apertura lavoro dal menu: l'immagine si ingrandisce a tutto schermo, poi si apre il progetto */
-(function(){
-  const work=document.getElementById('work'); if(!work) return;
-  const reduce=window.matchMedia('(prefers-reduced-motion:reduce)');
-  let busy=false;
-  document.addEventListener('click',e=>{
-    if(busy||e.defaultPrevented||reduce.matches||e.button!==0||e.metaKey||e.ctrlKey) return;
-    const a=e.target.closest('#work a[href^="#"]'); if(!a) return;
-    const id=a.getAttribute('href').slice(1); const art=document.getElementById(id);
-    if(!art||!art.classList.contains('case')) return;
-    let img=null;
-    if(a.classList.contains('tile')) img=a.querySelector('.tile-media img');
-    else { const ov=work.querySelector('.wfm-i'); img=ov&&ov.querySelector('img.on'); }
-    if(!img||!img.getBoundingClientRect().width) return;
-    e.preventDefault(); busy=true;
-    const r=img.getBoundingClientRect();
-    const z=document.createElement('img'); z.className='zoomfx'; z.alt=''; z.src=img.currentSrc||img.src;
-    Object.assign(z.style,{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px',filter:'none'});
-    document.body.appendChild(z);
-    const src=z.src; if(/thumb-cover-/.test(src)&&!/daje/.test(src)){const hi=new Image();hi.onload=()=>{z.src=hi.src;};hi.src=src.replace('thumb-cover-','cover-');}
-    const W=innerWidth,H=innerHeight;
-    const anim=z.animate([{left:r.left+'px',top:r.top+'px',width:r.width+'px',height:r.height+'px'},{left:'0px',top:'0px',width:W+'px',height:H+'px'}],{duration:650,easing:'cubic-bezier(.7,0,.2,1)',fill:'forwards'});
-    anim.onfinish=()=>{
-      location.hash=id;
-      setTimeout(()=>{ z.animate([{opacity:1},{opacity:0}],{duration:500,easing:'ease',fill:'forwards'}).onfinish=()=>{z.remove();busy=false;}; },120);
-    };
-  });
 })();
 </script>
 </body></html>
