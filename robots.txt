@@ -1,0 +1,44 @@
+# Sofia Bertini — portfolio
+# Tutti i motori di ricerca e gli assistenti AI possono leggere il sito.
+
+User-agent: *
+Allow: /
+
+# Ricerca di ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Ricerca di Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (anche Gemini) e Bing
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://www.sofiabertini.com/sitemap.xml
