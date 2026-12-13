@@ -946,7 +946,6 @@ body[data-view="about"]{background:var(--paper)}
   .mpw .fr::-webkit-scrollbar{display:none}
   .mpw .fr>*{display:block;height:100%;width:auto;min-width:100%;max-width:none;object-fit:cover;opacity:0;transition:opacity 1.4s ease}
   .mpw .fr>.on{opacity:1}
-  .mpw .fr.noslide{overflow:hidden;touch-action:pan-y}
   .mpw .fw>i{position:absolute;right:12px;bottom:12px;padding:5px 9px;border-radius:999px;background:rgba(17,17,15,.55);color:#f5f3ee;font:600 9px/1 var(--sans);letter-spacing:.14em;font-style:normal;pointer-events:none;display:none}
   .mpw .fw.wide>i{display:block}
   .mpw .mpn{padding:30px 20px 70px}
@@ -1722,7 +1721,6 @@ setLanguage(savedLanguage||(navigator.language.toLowerCase().startsWith('it')?'i
   /* Progetto */
   const wrap=document.createElement('div'); wrap.className='mpw'; proj.appendChild(wrap);
   const T=el=>el?el.outerHTML:'';
-  const NOSLIDE=['culture']; /* progetti dove su telefono le immagini restano ritagliate e non scorrono */
   function build(id){
     const art=document.getElementById(id); if(!art) return false;
     const i=P.findIndex(p=>p.id===id), p=P[i], n=P[(i+1)%N];
@@ -1741,7 +1739,7 @@ setLanguage(savedLanguage||(navigator.language.toLowerCase().startsWith('it')?'i
     const lang=document.documentElement.lang==='it'?'it':'en'; wrap.querySelectorAll('[data-en]').forEach(e=>{e.textContent=e.dataset[lang];});
     const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.target.play)e.target.play().catch(()=>{});io.unobserve(e.target);}}),{threshold:.2});
     wrap.querySelectorAll('.io').forEach(x=>io.observe(x));
-    wrap.querySelectorAll('.fr').forEach(f=>{const el=f.firstElementChild;const c=()=>{const over=f.scrollWidth-f.clientWidth; if(NOSLIDE.includes(id)){ f.classList.add('noslide'); f.scrollLeft=over/2; return; } f.parentNode.classList.toggle('wide',over>8);f.scrollLeft=over/2;};
+    wrap.querySelectorAll('.fr').forEach(f=>{const el=f.firstElementChild;const c=()=>{const over=f.scrollWidth-f.clientWidth;f.parentNode.classList.toggle('wide',over>8);f.scrollLeft=over/2;};
       if(el.tagName==='IMG'){el.complete?c():el.addEventListener('load',c,{once:true});}else el.addEventListener('loadedmetadata',c,{once:true});});
     return true;
   }
