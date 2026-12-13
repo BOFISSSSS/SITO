@@ -1722,7 +1722,7 @@ setLanguage(savedLanguage||(navigator.language.toLowerCase().startsWith('it')?'i
   /* Progetto */
   const wrap=document.createElement('div'); wrap.className='mpw'; proj.appendChild(wrap);
   const T=el=>el?el.outerHTML:'';
-  const NOSLIDE=['culture','vip']; /* progetti dove su telefono le immagini restano ritagliate e non scorrono */
+  const NOSLIDE=['culture']; /* progetti dove su telefono le immagini restano ritagliate e non scorrono */
   function build(id){
     const art=document.getElementById(id); if(!art) return false;
     const i=P.findIndex(p=>p.id===id), p=P[i], n=P[(i+1)%N];
