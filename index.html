@@ -502,6 +502,12 @@ img.broken,video.broken{visibility:hidden}
 .case.ed>.del-posts>img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
 .case.ed>.del-vetro{display:grid;grid-template-columns:1fr;gap:var(--mgap);margin-bottom:var(--mgap)}
 .case.ed>.del-vetro>img{width:100%;height:auto;display:block}
+.case.ed>.fo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--mgap);margin-bottom:var(--mgap)}
+.case.ed>.fo-grid>video{width:100%;height:auto;aspect-ratio:1/1;display:block;object-fit:cover}
+@media(max-width:820px){.case.ed>.fo-grid{grid-template-columns:repeat(2,1fr)}}
+.case.ed>.grid-2.fo-pair>video,.case.ed>.grid-2.fo-pair>img{width:100%!important;aspect-ratio:1/1!important;height:auto!important;object-fit:cover!important;display:block}
+#fo>.ed-hero,#fo>.ed-hero>img{height:auto!important;max-height:none!important;aspect-ratio:16/9!important}
+#fo>.ed-hero>img{width:100%!important;object-fit:cover!important}
 @media (min-width:821px){.case.ed>.del-vetro,.case.ed>.del-posts,.case.ed>.del-pair{margin-left:calc(-1*var(--pad))!important;margin-right:calc(-1*var(--pad))!important}}
 .case.ed>figure.dj-palette-top{margin-bottom:0!important}
 .case.ed>figure.dj-banda{margin-top:0!important}
@@ -1006,6 +1012,7 @@ body[data-view="about"]{background:var(--paper)}
     <a class="tile" href="#35mm"><figure class="tile-media"><img alt="35 MM Film Festival" src="assets/thumb-cover-35mm-o.webp" decoding="async" width="600" height="800"/></figure><div class="tile-info"><span class="tile-no">09</span><h2>35 MM Film Festival</h2><span><span data-en="Rebranding · Social Media · Event Materials" data-it="Rebranding · Social media · Materiali evento">Rebranding · Social Media · Event Materials</span></span></div></a>
     <a class="tile" href="#horseshop"><figure class="tile-media"><img alt="Horseshop Brewery" src="assets/thumb-cover-horseshop-o.webp" decoding="async" width="600" height="800"/></figure><div class="tile-info"><span class="tile-no">10</span><h2>Horseshop Brewery</h2><span><span data-en="Brand Identity · Illustration · Packaging" data-it="Brand identity · Illustrazione · Packaging">Brand Identity · Illustration · Packaging</span></span></div></a>
     <a class="tile" href="#daje"><figure class="tile-media"><img alt="Daje" src="assets/thumb-cover-daje-logo.webp" decoding="async" width="600" height="800"/></figure><div class="tile-info"><span class="tile-no">11</span><h2>Daje</h2><span><span data-en="App Design · UX/UI · Brand Identity" data-it="App design · UX/UI · Brand identity">App Design · UX/UI · Brand Identity</span></span></div></a>
+    <a class="tile" href="#fo"><figure class="tile-media"><img alt="Fuori Orario" src="assets/thumb-cover-fo.webp" decoding="async" width="600" height="800"/></figure><div class="tile-info"><span class="tile-no">12</span><h2>Fuori Orario</h2><span><span data-en="Illustration · Animation · Product Design" data-it="Illustrazione · Animazione · Product design">Illustration · Animation · Product Design</span></span></div></a>
   </div>
 
 </section>
@@ -1015,7 +1022,7 @@ body[data-view="about"]{background:var(--paper)}
 <section class="case-studies">
 
 <article class="case ed" id="open">
-<div class="uy-bar"><span>01/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
+<div class="uy-bar"><span>01/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
 <p class="uy-tags"><span data-en="#COMMUNICATION SYSTEM #EDITORIAL DESIGN #AI ART DIRECTION" data-it="#SISTEMA DI COMUNICAZIONE #EDITORIAL DESIGN #AI ART DIRECTION">#COMMUNICATION SYSTEM #EDITORIAL DESIGN #AI ART DIRECTION</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>01</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2025</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Editorial Design" data-it="Editorial design">Editorial Design</span> · <span data-en="AI Art Direction" data-it="AI art direction">AI Art Direction</span> · <span data-en="Digital Communication" data-it="Comunicazione digitale">Digital Communication</span> · <span data-en="Presentation Design" data-it="Presentation design">Presentation Design</span></dd></div></dl><h2>OpenEconomics</h2><p class="ed-sub"><span data-en="Designing clarity for public funding, economic evaluation and strategic investment." data-it="Progettare chiarezza per finanziamenti pubblici, valutazione economica e investimenti strategici.">Designing clarity for public funding, economic evaluation and strategic investment.</span></p></header>
@@ -1037,7 +1044,7 @@ body[data-view="about"]{background:var(--paper)}
 </div>
 </article>
 <article class="case ed" id="san">
-<div class="uy-bar"><span>02/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2024</span></div>
+<div class="uy-bar"><span>02/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2024</span></div>
 <p class="uy-tags"><span data-en="#LUXURY BRAND IDENTITY #ART DIRECTION #VISUAL LANGUAGE" data-it="#BRAND IDENTITY LUXURY #ART DIRECTION #LINGUAGGIO VISIVO">#LUXURY BRAND IDENTITY #ART DIRECTION #VISUAL LANGUAGE</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>02</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2024</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Brand Identity" data-it="Brand identity">Brand Identity</span> · <span data-en="Logo Design" data-it="Logo design">Logo Design</span> · <span data-en="Art Direction" data-it="Art direction">Art Direction</span> · <span data-en="Visual Language" data-it="Linguaggio visivo">Visual Language</span></dd></div></dl><h2>SanPietro</h2><p class="ed-sub"><span data-en="Translating Italian leather craftsmanship into a contemporary luxury identity." data-it="Tradurre l’artigianalità italiana della pelle in un’identità luxury contemporanea.">Translating Italian leather craftsmanship into a contemporary luxury identity.</span></p></header>
@@ -1060,7 +1067,7 @@ body[data-view="about"]{background:var(--paper)}
 <div class="dark-panel logo-panel"><img data-intera="1" decoding="async" loading="lazy" alt="SanPietro logo" src="assets/san-logo.svg"/></div>
 </article>
 <article class="case ed" id="del">
-<div class="uy-bar"><span>03/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
+<div class="uy-bar"><span>03/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
 <p class="uy-tags"><span data-en="#CONCEPT CAMPAIGN #EUROCUCINA 2026 #CREATIVE DIRECTION" data-it="#CONCEPT CAMPAIGN #EUROCUCINA 2026 #DIREZIONE CREATIVA">#CONCEPT CAMPAIGN #EUROCUCINA 2026 #CREATIVE DIRECTION</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>03</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2026</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Creative Direction" data-it="Direzione creativa">Creative Direction</span> · <span data-en="Campaign Concept" data-it="Concept di campagna">Campaign Concept</span> · <span data-en="Visual Research" data-it="Ricerca visiva">Visual Research</span> · <span data-en="Digital Launch" data-it="Lancio digitale">Digital Launch</span></dd></div></dl><h2>Del Tongo</h2><p class="ed-sub"><span data-en="“Oltre la superficie” — a concept campaign for Eurocucina 2026." data-it="“Oltre la superficie” — una concept campaign per Eurocucina 2026.">“Oltre la superficie” — a concept campaign for Eurocucina 2026.</span></p></header>
@@ -1074,7 +1081,7 @@ body[data-view="about"]{background:var(--paper)}
 <div class="del-vetro"><img decoding="async" loading="lazy" alt="Del Tongo — kitchen behind frosted glass" src="assets/del-finale-3.webp"/></div>
 </article>
 <article class="case ed" id="culture">
-<div class="uy-bar"><span>04/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2024</span></div>
+<div class="uy-bar"><span>04/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2024</span></div>
 <p class="uy-tags"><span data-en="#CULTURAL IDENTITY SYSTEM #EVENT BRANDING #ENVIRONMENTAL GRAPHICS" data-it="#SISTEMA DI IDENTITÀ CULTURALE #EVENT BRANDING #GRAFICA AMBIENTALE">#CULTURAL IDENTITY SYSTEM #EVENT BRANDING #ENVIRONMENTAL GRAPHICS</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>04</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2024</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Brand Identity" data-it="Brand identity">Brand Identity</span> · <span data-en="Logo Design" data-it="Logo design">Logo Design</span> · <span data-en="Event Branding" data-it="Event branding">Event Branding</span> · <span data-en="Environmental Graphics" data-it="Grafica ambientale">Environmental Graphics</span></dd></div></dl><h2>Culture Strike</h2><p class="ed-sub"><span data-en="A cultural identity system designed for impact across city, stage and communication." data-it="Un sistema di identità culturale progettato per generare impatto nella città, sul palco e nella comunicazione.">A cultural identity system designed for impact across city, stage and communication.</span></p></header>
@@ -1097,7 +1104,7 @@ body[data-view="about"]{background:var(--paper)}
 <figure class="full"><img data-intera="1" decoding="async" loading="lazy" alt="Culture Strike event stage" src="assets/culture-event.jpg"/></figure>
 </article>
 <article class="case ed" id="vip">
-<div class="uy-bar"><span>05/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
+<div class="uy-bar"><span>05/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
 <p class="uy-tags"><span data-en="#EVENT IDENTITY #BRAND EXPERIENCE #DIGITAL COMMUNICATION" data-it="#IDENTITÀ EVENTO #BRAND EXPERIENCE #COMUNICAZIONE DIGITALE">#EVENT IDENTITY #BRAND EXPERIENCE #DIGITAL COMMUNICATION</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>05</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2026</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Event Identity" data-it="Identità dell’evento">Event Identity</span> · <span data-en="Environmental Graphics" data-it="Grafica ambientale">Environmental Graphics</span> · <span data-en="Digital Design" data-it="Digital design">Digital Design</span> · <span data-en="Presentation Design" data-it="Presentation design">Presentation Design</span></dd></div></dl><h2>VIP Tennis Cup</h2><p class="ed-sub"><span data-en="Building a complete brand experience for an international tennis event in Sardinia." data-it="Costruire una brand experience completa per un evento internazionale di tennis in Sardegna.">Building a complete brand experience for an international tennis event in Sardinia.</span></p></header>
@@ -1108,7 +1115,7 @@ body[data-view="about"]{background:var(--paper)}
 <div class="grid-2"><img decoding="async" loading="lazy" alt="VIP Tennis Cup sponsor backdrop" src="assets/vip-backdrop.webp"/><img style="object-position:50% 70%" decoding="async" loading="lazy" alt="VIP Tennis Cup court signage" src="assets/vip-signage.webp"/></div>
 </article>
 <article class="case ed" id="nesta">
-<div class="uy-bar"><span>06/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025–2026</span></div>
+<div class="uy-bar"><span>06/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025–2026</span></div>
 <p class="uy-tags"><span data-en="#BRAND IDENTITY #UX/UI DESIGN #DIGITAL EXPERIENCE" data-it="#BRAND IDENTITY #UX/UI DESIGN #ESPERIENZA DIGITALE">#BRAND IDENTITY #UX/UI DESIGN #DIGITAL EXPERIENCE</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>06</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2025–2026</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Brand Strategy" data-it="Strategia di brand">Brand Strategy</span> · <span data-en="Logo &amp; Identity" data-it="Logo e identità">Logo &amp; Identity</span> · UX/UI Design · <span data-en="Digital Product" data-it="Prodotto digitale">Digital Product</span></dd></div></dl><h2>Nesta House</h2><p class="ed-sub"><span data-en="A modular identity and digital experience for contemporary hospitality." data-it="Un’identità modulare e un’esperienza digitale per l’ospitalità contemporanea.">A modular identity and digital experience for contemporary hospitality.</span></p></header>
@@ -1123,7 +1130,7 @@ body[data-view="about"]{background:var(--paper)}
 <div class="nesta-ui-grid nesta-keys"><img decoding="async" loading="lazy" alt="Nesta House ceramic keyring" src="assets/nesta-keyring-1.webp"/><img decoding="async" loading="lazy" alt="Nesta House keyring with keys" src="assets/nesta-keyring-2.webp"/></div>
 </article>
 <article class="case ed" id="house">
-<div class="uy-bar"><span>07/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
+<div class="uy-bar"><span>07/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
 <p class="uy-tags"><span data-en="#BRAND IDENTITY #CHARACTER DESIGN #PRINT" data-it="#BRAND IDENTITY #CHARACTER DESIGN #STAMPA">#BRAND IDENTITY #CHARACTER DESIGN #PRINT</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>07</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2025</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd>Brand Identity · Logo Design · Character Design · Print &amp; Promo</dd></div></dl><h2>House Master</h2><p class="ed-sub"><span data-en="A bold, ironic identity for a home care service in Milan." data-it="Un’identità audace e ironica per un servizio di home care a Milano.">A bold, ironic identity for a home care service in Milan.</span></p></header>
@@ -1139,7 +1146,7 @@ body[data-view="about"]{background:var(--paper)}
 <figure class="full"><img data-intera="1" decoding="async" alt="House Master — Home Care Solutions" loading="lazy" src="assets/house-01.webp"/></figure>
 </article>
 <article class="case ed" id="boldbrew">
-<div class="uy-bar"><span>08/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2023</span></div>
+<div class="uy-bar"><span>08/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2023</span></div>
 <p class="uy-tags"><span data-en="#BRAND IDENTITY #ILLUSTRATION #PACKAGING" data-it="#BRAND IDENTITY #ILLUSTRAZIONE #PACKAGING">#BRAND IDENTITY #ILLUSTRATION #PACKAGING</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>08</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2023</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd>Brand Identity · Illustration · Packaging · Communication</dd></div></dl><h2>Bold Brew Coffee</h2><p class="ed-sub"><span data-en="A hand-drawn identity and packaging for an independent coffee brand from Oregon." data-it="Identità illustrata e packaging per un brand di caffè indipendente dell’Oregon.">A hand-drawn identity and packaging for an independent coffee brand from Oregon.</span></p></header>
@@ -1156,7 +1163,7 @@ body[data-view="about"]{background:var(--paper)}
 <figure class="full"><img data-intera="1" decoding="async" alt="Bold Brew Coffee 04" loading="lazy" src="assets/boldbrew-04.webp"/></figure>
 </article>
 <article class="case ed" id="35mm">
-<div class="uy-bar"><span>09/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
+<div class="uy-bar"><span>09/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2025</span></div>
 <p class="uy-tags"><span data-en="#REBRANDING #SOCIAL MEDIA #EVENT MATERIALS" data-it="#REBRANDING #SOCIAL MEDIA #MATERIALI EVENTO">#REBRANDING #SOCIAL MEDIA #EVENT MATERIALS</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>09</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2025</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd>Rebranding · Logo Design · Social Media · Event Materials</dd></div></dl><h2>35 MM Film Festival</h2><p class="ed-sub"><span data-en="Rebranding a young film festival for its second edition." data-it="Il rebranding di un giovane festival di cinema per la sua seconda edizione.">Rebranding a young film festival for its second edition.</span></p></header>
@@ -1186,7 +1193,7 @@ body[data-view="about"]{background:var(--paper)}
 <figure class="full"><img data-intera="1" decoding="async" alt="35 MM Film Festival rebranding 23" loading="lazy" src="assets/35mm-23.webp"/></figure>
 </article>
 <article class="case ed" id="horseshop">
-<div class="uy-bar"><span>10/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2020</span></div>
+<div class="uy-bar"><span>10/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2020</span></div>
 <p class="uy-tags"><span data-en="#BRAND IDENTITY #ILLUSTRATION #PACKAGING" data-it="#BRAND IDENTITY #ILLUSTRAZIONE #PACKAGING">#BRAND IDENTITY #ILLUSTRATION #PACKAGING</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>10</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2020</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd>Brand Identity · Illustration · Packaging · Signage</dd></div></dl><h2>Horseshop Brewery</h2><p class="ed-sub"><span data-en="A playful identity for a craft brewery with a horse’s personality." data-it="Un’identità giocosa per un birrificio artigianale con la personalità di un cavallo.">A playful identity for a craft brewery with a horse’s personality.</span></p></header>
@@ -1200,7 +1207,7 @@ body[data-view="about"]{background:var(--paper)}
 <figure class="full"><video data-intera="1" class="lazyv" loop="" muted="" playsinline="" preload="none"><source src="assets/horseshop-01.webm" type="video/webm"/><source src="assets/horseshop-01.mp4" type="video/mp4"/></video></figure>
 </article>
 <article class="case ed" id="daje">
-<div class="uy-bar"><span>11/11</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
+<div class="uy-bar"><span>11/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
 <p class="uy-tags"><span data-en="#APP DESIGN #UX/UI #BRAND IDENTITY #PROTOTYPING" data-it="#APP DESIGN #UX/UI #BRAND IDENTITY #PROTOTIPAZIONE">#APP DESIGN #UX/UI #BRAND IDENTITY #PROTOTYPING</span></p>
 
 <header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>11</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2026</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="App Design" data-it="App design">App Design</span> · UX/UI Design · <span data-en="Brand Identity" data-it="Brand identity">Brand Identity</span> · <span data-en="Interactive Prototype" data-it="Prototipo interattivo">Interactive Prototype</span></dd></div></dl><h2>Daje</h2><p class="ed-sub"><span data-en="An app to find training partners at your own level, outdoors in your city’s parks and in the mountains, wherever you are." data-it="Un’app per trovare compagni di allenamento del tuo livello, all’aperto nei parchi della tua città e in montagna, ovunque tu sia.">An app to find training partners at your own level, outdoors in your city’s parks and in the mountains, wherever you are.</span></p></header>
@@ -1220,6 +1227,16 @@ body[data-view="about"]{background:var(--paper)}
 <div class="grid-2 dj-pair"><img decoding="async" loading="lazy" alt="Daje propose an outing" src="assets/dj-propA-2.webp" data-intera=""/><img decoding="async" loading="lazy" alt="Daje meeting point and format" src="assets/dj-propB-2.webp" data-intera=""/></div>
 <figure class="full"><img decoding="async" loading="lazy" alt="Daje sporting level" src="assets/dj-level-2.webp" data-intera=""/></figure>
 <figure class="full"><img decoding="async" loading="lazy" alt="Daje — Grazie" src="assets/dj-end-2.webp" data-intera=""/></figure>
+</article>
+<article class="case ed" id="fo">
+<div class="uy-bar"><span>12/12</span><b><span data-en="Work" data-it="Progetti">Work</span></b><span>2026</span></div>
+<p class="uy-tags"><span data-en="#ILLUSTRATION #ANIMATION #PRODUCT DESIGN" data-it="#ILLUSTRAZIONE #ANIMAZIONE #PRODUCT DESIGN">#ILLUSTRATION #ANIMATION #PRODUCT DESIGN</span></p>
+
+<header class="ed-head"><dl class="ed-meta"><div><dt><span data-en="Project" data-it="Progetto">Project</span></dt><dd>12</dd></div><div><dt><span data-en="Year" data-it="Anno">Year</span></dt><dd>2026</dd></div><div class="ed-scope"><dt><span data-en="Scope" data-it="Ambiti">Scope</span></dt><dd><span data-en="Illustration" data-it="Illustrazione">Illustration</span> · <span data-en="Animation" data-it="Animazione">Animation</span> · Product Design · <span data-en="Personal project" data-it="Progetto personale">Personal project</span></dd></div></dl><h2>Fuori Orario</h2><p class="ed-sub"><span data-en="A wall clock where time is told by people: their legs are the hands." data-it="Un orologio da parete dove l’ora la segnano le persone: le loro gambe sono le lancette.">A wall clock where time is told by people: their legs are the hands.</span></p></header>
+<figure class="ed-hero hero-media"><img decoding="async" loading="lazy" alt="Fuori Orario — wall clock" src="assets/fo-hero.webp"/></figure>
+<div class="story ed-story"><span class="label"><span data-en="Overview" data-it="Panoramica">Overview</span></span><div class="story-grid"><p><span data-en="Fuori Orario started as a series of illustrated characters, each with their own style, colours and way of moving. Pinned at the hips, their legs turn into the hands of a clock." data-it="Fuori Orario nasce come una serie di personaggi illustrati, ognuno con il suo stile, i suoi colori e il suo modo di muoversi. Fissati sui fianchi, le loro gambe diventano le lancette di un orologio.">Fuori Orario started as a series of illustrated characters, each with their own style, colours and way of moving. Pinned at the hips, their legs turn into the hands of a clock.</span></p><p class="small"><span data-en="I drew and animated the characters first, then brought them onto a real object: a wall clock where the face becomes a stage and every hour has its own step." data-it="Ho disegnato e animato i personaggi, poi li ho portati su un oggetto vero: un orologio da parete in cui il quadrante diventa un palco e ogni ora ha il suo passo.">I drew and animated the characters first, then brought them onto a real object: a wall clock where the face becomes a stage and every hour has its own step.</span></p></div></div>
+<div class="fo-grid"><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 1"><source src="assets/fo-01.webm" type="video/webm"/><source src="assets/fo-01.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 2"><source src="assets/fo-02.webm" type="video/webm"/><source src="assets/fo-02.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 3"><source src="assets/fo-03.webm" type="video/webm"/><source src="assets/fo-03.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 4"><source src="assets/fo-04.webm" type="video/webm"/><source src="assets/fo-04.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 5"><source src="assets/fo-05.webm" type="video/webm"/><source src="assets/fo-05.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 6"><source src="assets/fo-06.webm" type="video/webm"/><source src="assets/fo-06.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 7"><source src="assets/fo-07.webm" type="video/webm"/><source src="assets/fo-07.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 8"><source src="assets/fo-08.webm" type="video/webm"/><source src="assets/fo-08.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 9"><source src="assets/fo-09.webm" type="video/webm"/><source src="assets/fo-09.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 10"><source src="assets/fo-10.webm" type="video/webm"/><source src="assets/fo-10.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 11"><source src="assets/fo-11.webm" type="video/webm"/><source src="assets/fo-11.mp4" type="video/mp4"/></video><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock 12"><source src="assets/fo-12.webm" type="video/webm"/><source src="assets/fo-12.mp4" type="video/mp4"/></video></div>
+<div class="grid-2 fo-pair"><video class="lazyv" loop="" muted="" playsinline="" preload="none" aria-label="Fuori Orario — animated clock illustration"><source src="assets/fo-13.webm" type="video/webm"/><source src="assets/fo-13.mp4" type="video/mp4"/></video><img decoding="async" loading="lazy" alt="Fuori Orario — wall clock" src="assets/fo-prodotto.webp"/></div>
 </article>
 
 </section>
